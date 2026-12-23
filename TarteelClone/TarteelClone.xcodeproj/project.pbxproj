@@ -1,0 +1,26 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		A10000000000000000000001 /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600;}; buildConfigurationList = A10000000000000000000002; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = A10000000000000000000003; productRefGroup = A10000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000005,);};
+		A10000000000000000000003 /* Main group */ = {isa = PBXGroup; children = (A10000000000000000000006, A10000000000000000000008, A10000000000000000000004,); sourceTree = "<group>";};
+		A10000000000000000000004 /* Products */ = {isa = PBXGroup; children = (A10000000000000000000009,); name = Products; sourceTree = "<group>";};
+		A10000000000000000000006 /* TarteelCloneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TarteelCloneApp.swift; sourceTree = "<group>";};
+		A10000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = TarteelClone.xcodeproj/Info.plist; sourceTree = "<group>";};
+		A10000000000000000000009 /* TarteelClone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TarteelClone.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		A1000000000000000000000A /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A1000000000000000000000D,); runOnlyForDeploymentPostprocessing = 0;};
+		A1000000000000000000000B /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A1000000000000000000000C /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		A1000000000000000000000D /* TarteelCloneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006;};
+		A10000000000000000000005 /* TarteelClone */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000000F; buildPhases = (A1000000000000000000000A, A1000000000000000000000B, A1000000000000000000000C,); buildRules = (); dependencies = (); name = TarteelClone; productName = TarteelClone; productReference = A10000000000000000000009; productType = "com.apple.product-type.application";};
+		A10000000000000000000002 /* Project config list */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000010, A10000000000000000000011,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A1000000000000000000000F /* Target config list */ = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000012, A10000000000000000000013,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		A10000000000000000000010 /* Project Debug */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Debug;};
+		A10000000000000000000011 /* Project Release */ = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 16.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0;}; name = Release;};
+		A10000000000000000000012 /* App Debug */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TarteelClone.xcodeproj/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = uz.tilovat.quran; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Debug;};
+		A10000000000000000000013 /* App Release */ = {isa = XCBuildConfiguration; buildSettings = {GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = TarteelClone.xcodeproj/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = uz.tilovat.quran; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2";}; name = Release;};
+	};
+	rootObject = A10000000000000000000001;
+}
